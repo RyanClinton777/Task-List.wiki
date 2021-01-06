@@ -2,7 +2,7 @@
 This is my submission for the project requirement for Data Representation and Querying in Year 3 of Computing in Software Development.
 
 ## What
-This is a simple productivity app that allows users to manage a list of their tasks that need to do.
+This is a simple productivity app that allows users to manage a list of tasks that they need to do.
 
 ## Technical
 This is a MERN Client-Server application, both have been consolidated in the production build, and the server will send front end components when run from localhost:4000 now.
