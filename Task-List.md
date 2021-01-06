@@ -5,7 +5,7 @@ This is my submission for the project requirement for Data Representation and Qu
 This is a simple productivity app that allows users to manage a list of tasks that they need to do.
 
 ## Technical
-This is a MERN Client-Server application, both have been consolidated in the production build, and the server will send front end components when run from localhost:4000 now.
+This is a MERN Client-Server application, both have been consolidated in the production build, and the server will deliver the front-end to clients on localhost:4000 now.
 It has full CRUD capability, with a cloud-hosted MongoDB database.
 
 Tasks are stored as JSON in a cloud-hosted MongoDB database and have the following structure:
